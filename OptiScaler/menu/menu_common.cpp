@@ -6139,8 +6139,10 @@ void MenuCommon::RenderFrameGenerationRuntimeSettings(RenderMenuContext& ctx)
             }
             else if (targetFps > 0.0f && constantSupported)
             {
-                ImGui::TextColored(StatusOk(), "Constant %.0f FPS, paced by %s", targetFps,
-                                   status.metering ? "the driver" : "OptiScaler");
+                ImGui::TextColored(StatusOk(),
+                                   status.metering ? "Constant %.0f FPS, paced by the driver"
+                                                   : "Constant %.0f FPS, paced by OptiScaler",
+                                   targetFps);
 
                 ImGui::Text("Latency: %.1f ms", status.latencyMs);
                 ShowTooltip("Time from when the game started a frame until it's shown.\n"

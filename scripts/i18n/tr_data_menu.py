@@ -481,4 +481,29 @@ TR_MENU = {
     "Residual map": ("残差图", "Debug view mode"),
     "Change magnitude": ("变化幅度", "Debug view mode"),
     "Neural (BaBa)": ("神经锐化 (BaBa)", "Sharpening method"),
+    # Upstream 9e0e8b71: constant FPS pacing, latency status and FPS overlay hide options.
+    "Constant FPS": ("恒定帧率", "Flip Meter constant FPS slider"),
+    "Constant %.0f FPS, paced by the driver": (
+        "恒定 %.0f FPS，由驱动控制节拍", "Constant FPS pacing status"),
+    "Constant %.0f FPS, paced by OptiScaler": (
+        "恒定 %.0f FPS，由 OptiScaler 控制节拍", "Constant FPS pacing status"),
+    "Fixed output frame rate: frame generation adds as many frames\n"
+    "as needed, also while the game's frame rate changes.\n"
+    "Works best with DLSS Enabler as the FG replacement.\n"
+    "Needs VRR, set it a bit below the display's refresh rate.\n"
+    "Replaces the Frame Gen multiplier while on.": (
+        "固定输出帧率：帧生成会按需补充帧数，\n"
+        "即使游戏帧率发生变化也能保持。\n"
+        "作为帧生成替代方案时，与 DLSS Enabler 搭配效果最佳。\n"
+        "需要 VRR，建议设得略低于显示器刷新率。\n"
+        "开启后将替代帧生成倍率设置。", "Constant FPS tooltip"),
+    "Latency: %.1f ms": ("延迟：%.1f ms", "Flip Meter latency"),
+    "Time from when the game started a frame until it's shown.\n"
+    "Rises after a hitch and comes back down within seconds.": (
+        "从游戏开始渲染一帧到画面显示出来的时间。\n卡顿后会升高，并在几秒内回落。", "Flip Meter latency tooltip"),
+    "Hide API": ("隐藏 API", "FPS overlay option"),
+    "Hide API in front of the FPS row": ("在 FPS 行前隐藏 API", "FPS overlay option tooltip"),
+    "Hide Upscaler": ("隐藏超分信息", "FPS overlay option"),
+    "Hide upscaler info at the end of the FPS row": (
+        "隐藏 FPS 行末尾的超分辨率信息", "FPS overlay option tooltip"),
 }
